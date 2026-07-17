@@ -1,0 +1,32 @@
+# ─── Dependencies & build artifacts (React prototype) ───
+node_modules/
+dist/
+
+# ─── WordPress: core, third-party & commercial code never enters Git ───
+# افزونه‌ها و قالب‌های تجاری (Elementor Pro، Gravity Forms، Digits و…) هرگز
+# داخل ریپازیتوری کامیت نمی‌شوند؛ فقط برای بررسی سازگاری به‌صورت محلی استفاده می‌شوند.
+wp-content/plugins/*
+!wp-content/plugins/iranzamin-core/
+wp-content/themes/*
+!wp-content/themes/iranzamin/
+wp-content/mu-plugins/
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/*.sql
+
+# ─── WordPress config & secrets ───
+wp-config.php
+wp-config-*.php
+.htaccess
+.env
+.env.*
+*.pem
+*.key
+
+# ─── Archives (commercial plugin ZIPs are review-only) ───
+*.zip
+
+# ─── OS / editor noise ───
+.DS_Store
+Thumbs.db
+*.log
