@@ -129,6 +129,7 @@ final class IRZ_Admin {
 		$tabs = array(
 			'general'      => 'عمومی',
 			'org-form'     => 'فرم سازمانی',
+			'pricing'      => 'قیمت‌گذاری و نرخ‌ها',
 			'sms'          => 'پیامک',
 			'integrations' => 'وضعیت اتصالات',
 		);
@@ -158,6 +159,10 @@ final class IRZ_Admin {
 		}
 
 		$checks = $this->integration_checks();
+
+		// تب قیمت‌گذاری فرم جداگانه‌ای با گروه گزینه مخصوص خود دارد.
+		$settings_group = 'pricing' === $current_tab ? 'irz_pricing' : 'irz_settings';
+		$library        = 'pricing' === $current_tab ? IRZ_Pricing_Rules::get_library() : null;
 
 		include IRZ_PLUGIN_PATH . 'admin/views/settings-page.php';
 	}

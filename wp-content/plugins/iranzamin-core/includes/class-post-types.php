@@ -18,6 +18,7 @@ final class IRZ_Post_Types {
 
 	public const ORG     = 'irz_organization';
 	public const REQUEST = 'irz_request';
+	public const PRODUCT = 'irz_print_product';
 
 	public function register(): void {
 		add_action( 'init', array( $this, 'register_types' ) );
@@ -73,6 +74,33 @@ final class IRZ_Post_Types {
 				'show_ui'             => true,
 				'show_in_menu'        => 'iranzamin',
 				'supports'            => array( 'title', 'author' ),
+				'capability_type'     => 'post',
+				'map_meta_cap'        => true,
+				'rewrite'             => false,
+				'query_var'           => false,
+				'show_in_rest'        => false,
+			)
+		);
+
+		register_post_type(
+			self::PRODUCT,
+			array(
+				'labels'              => array(
+					'name'               => 'محصولات چاپی',
+					'singular_name'      => 'محصول چاپی',
+					'add_new_item'       => 'افزودن محصول چاپی',
+					'edit_item'          => 'ویرایش محصول چاپی',
+					'all_items'          => 'محصولات چاپی',
+					'search_items'       => 'جستجوی محصولات',
+					'not_found'          => 'محصولی یافت نشد.',
+					'not_found_in_trash' => 'محصولی در زباله‌دان یافت نشد.',
+				),
+				'public'              => false,
+				'publicly_queryable'  => false,
+				'exclude_from_search' => true,
+				'show_ui'             => true,
+				'show_in_menu'        => 'iranzamin',
+				'supports'            => array( 'title', 'editor', 'thumbnail' ),
 				'capability_type'     => 'post',
 				'map_meta_cap'        => true,
 				'rewrite'             => false,

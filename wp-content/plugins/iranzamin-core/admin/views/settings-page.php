@@ -62,7 +62,7 @@ defined( 'ABSPATH' ) || exit;
 	<?php else : ?>
 
 	<form method="post" action="options.php">
-		<?php settings_fields( 'irz_settings' ); ?>
+		<?php settings_fields( $settings_group ); ?>
 
 		<?php if ( 'general' === $current_tab ) : ?>
 
@@ -157,6 +157,10 @@ defined( 'ABSPATH' ) || exit;
 				</table>
 
 			<?php endif; ?>
+
+		<?php elseif ( 'pricing' === $current_tab ) : ?>
+
+			<?php include IRZ_PLUGIN_PATH . 'admin/views/settings-pricing.php'; ?>
 
 		<?php elseif ( 'sms' === $current_tab ) : ?>
 

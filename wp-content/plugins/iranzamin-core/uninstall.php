@@ -19,6 +19,8 @@ IRZ_Roles::remove_roles();
 delete_option( 'irz_settings' );
 delete_option( 'irz_version' );
 delete_option( 'irz_sms_log' );
+delete_option( 'irz_pricing_library' );
+delete_option( 'irz_pricing_rules_version' );
 
 // توجه: پست‌های irz_organization و irz_request و متاهای مربوط به سفارش‌ها
 // آگاهانه نگه داشته می‌شوند. در صورت نیاز به پاک‌سازی کامل، یک ابزار جداگانه

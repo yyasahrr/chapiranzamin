@@ -3,7 +3,7 @@
  * Plugin Name:       Iranzamin Core — هسته چاپ ایران‌زمین
  * Plugin URI:        https://github.com/yyasahrr/chapiranzamin
  * Description:       منطق اصلی سایت چاپ ایران‌زمین: سازمان‌ها و اعضای آن‌ها، درخواست‌ها، موتور قیمت‌گذاری سمت سرور، اتصال WooCommerce (سبد خرید/سفارش/پرداخت)، گردش کار با Gravity Flow، اعلان پیامکی، نقش‌ها و دسترسی‌ها، REST API و یکپارچه‌سازی Elementor Pro و Digits. هیچ منطقی در قالب قرار نمی‌گیرد.
- * Version:           0.1.0
+ * Version:           0.2.0
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            Iranzamin
@@ -27,7 +27,7 @@ if ( version_compare( phpversion(), '7.4', '<' ) ) {
 	return;
 }
 
-define( 'IRZ_VERSION', '0.1.0' );
+define( 'IRZ_VERSION', '0.2.0' );
 define( 'IRZ_PLUGIN_FILE', __FILE__ );
 define( 'IRZ_PLUGIN_PATH', plugin_dir_path( __FILE__ ) );
 define( 'IRZ_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
